@@ -28,3 +28,5 @@ Fehlerberichte und Ideen sind als Issues willkommen.
 Hunter steht unter der [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
 
 Du darfst diese Software frei nutzen, kopieren, verändern und veröffentlichen. Wenn du sie weitergibst oder eine veränderte Version Nutzern über ein Netzwerk zur Verfügung stellst, musst du den vollständigen Quellcode deiner Version unter derselben Lizenz veröffentlichen.
+
+Copyright (C) 2026 smllaupp-code. Lizenziert unter den Bedingungen der AGPL-3.0; siehe [LICENSE](LICENSE).
